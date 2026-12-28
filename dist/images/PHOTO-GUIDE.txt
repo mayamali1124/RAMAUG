@@ -1,0 +1,25 @@
+# Photo replacement guide
+Put your own image files in this folder and keep the names below, or update the matching paths in src/data/products.js / src/App.jsx.
+
+## Main pages
+hero-spices.jpg       Home hero banner
+company.png           About / company photo
+about-banner.jpg      About page banner
+products-banner.jpg   Products page banner
+process-banner.jpg    Process page banner
+quality-banner.jpg    Quality page banner
+ .jpg    Contact page banner
+
+## Product cards (managed in src/data/products.js)
+red-chilli.jpg
+turmeric.jpg
+coriander.jpg
+garam-masala.jpg
+fmcg.jpg
+bulk-packs.jpg
+
+## Process / quality images
+process-1.jpg through process-5.jpg
+quality-check.jpg
+
+Recommended: use JPG or WebP photos, landscape for banners and square/landscape for product cards.

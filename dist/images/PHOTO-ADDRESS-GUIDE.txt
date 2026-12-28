@@ -1,0 +1,29 @@
+RAMAYUG WEBSITE IMAGE REPLACEMENT GUIDE
+
+Image folder: public/images/
+In React code, use website paths starting with /images/
+
+Image name -> Website path -> Use
+logo.png -> /images/logo.png -> Company logo
+hero-banner.jpg -> /images/hero-banner.jpg -> Homepage main banner
+spices-collection.jpg -> /images/spices-collection.jpg -> FMCG / spices collection
+chilli-powder.jpg -> /images/chilli-powder.jpg -> Red chilli powder
+turmeric-powder.jpg -> /images/turmeric-powder.jpg -> Turmeric powder
+coriander-powder.jpg -> /images/coriander-powder.jpg -> Coriander powder
+manufacturing.jpg -> /images/manufacturing.jpg -> Factory / manufacturing
+grinding-process.jpg -> /images/grinding-process.jpg -> Grinding process
+raw-spices.jpg -> /images/raw-spices.jpg -> Raw ingredients
+premium-packaging.jpg -> /images/premium-packaging.jpg -> Product packaging
+indian-kitchen.jpg -> /images/indian-kitchen.jpg -> Indian kitchen lifestyle
+farm-to-factory.jpg -> /images/farm-to-factory.jpg -> Farm to factory
+about-us.jpg -> /images/about-us.jpg -> About company page
+quality-control.jpg -> /images/quality-control.jpg -> Quality testing / hygiene
+contact-banner.jpg -> /images/contact-banner.jpg -> Contact page banner
+
+IMPORTANT:
+- Replace the image file while keeping the exact filename and extension.
+- If you choose another extension, update the image path in the code too.
+- Product cards are configured in src/data/products.js. Their image field can be set like:
+  image: "/images/chilli-powder.jpg"
+- Add as many product images as needed and reference them in src/data/products.js.
+- The listed filenames are slots/examples; place your own actual image files in this folder.
